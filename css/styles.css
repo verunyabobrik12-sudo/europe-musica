@@ -825,3 +825,7 @@ h2{font-size:clamp(26px,2.7vw,40px)}
   .rv-map{border-radius:var(--r)}
   .rv-map iframe{min-height:460px}
 }
+
+/* Новогодний логотип. После праздников удалить всё ниже этой строки. */
+.logo img{height:54px}
+@media (max-width:639px){.logo img{height:46px}}
